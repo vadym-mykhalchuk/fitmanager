@@ -1,0 +1,6 @@
+dist
+coverage
+.vitest
+node_modules
+server/data
+package-lock.json
