@@ -15,5 +15,6 @@ server-start.out
 server-start.err
 server-verify.txt
 .codex
+trash/
 .env*
 !.env.example
