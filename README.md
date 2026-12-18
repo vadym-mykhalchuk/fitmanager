@@ -13,6 +13,8 @@
 | Dashboard | Athletes |
 |---|---|
 | ![FitManager dashboard](docs/screenshots/dashboard.png) | ![FitManager athletes](docs/screenshots/athletes.png) |
+| **Workout Schedule** | **Coaches** |
+| ![FitManager schedule](docs/screenshots/schedule.png) | ![FitManager coaches](docs/screenshots/coaches.png) |
 
 ---
 
