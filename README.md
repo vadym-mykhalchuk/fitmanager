@@ -1,5 +1,21 @@
 # FitManager
 
+![CI](https://github.com/vadym-mykhalchuk/fitmanager/actions/workflows/ci.yml/badge.svg)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)
+![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-Local-003B57?logo=sqlite&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+
+**EN:** Local full-stack admin system for a fitness club (athletes, coaches, workout schedules, capacity-checked bookings, memberships, payments, CSV export). Built with **React 19 + Vite + React Router**, **Express + TypeScript**, **SQLite**, and **Vitest** (16 automated backend/frontend tests, layered `routes -> services -> repositories` architecture).
+
+## Screenshots
+
+| Dashboard | Athletes |
+|---|---|
+| ![FitManager dashboard](docs/screenshots/dashboard.png) | ![FitManager athletes](docs/screenshots/athletes.png) |
+
+---
+
 FitManager - локальна інформаційна система для адміністрування фітнес-клубу. Застосунок веде атлетів, коучів, тренування, бронювання, абонементи, оплати й відвідування в одному інтерфейсі.
 
 Проєкт побудований як повний full-stack застосунок:
